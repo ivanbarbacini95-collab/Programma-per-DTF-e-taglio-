@@ -1,0 +1,12 @@
+PRINT STUDIO / CUT & DTF
+Apri PrintStudio.html su PC/Mac o usa GitHub Pages per iPhone/iPad.
+Per importazione estesa: python -m pip install -r requirements.txt
+Per AI testuale (opzionale, Python 3.10–3.12): python -m pip install -r requirements-ai.txt
+Avvia python server.py. Il browser si apre su http://127.0.0.1:8765.
+Il primo uso AI scarica CLIPSeg e OPUS-MT; nessuna chiave API.
+Esempi: "cane e logo", "persona, cappello". Il riconoscimento è probabilistico.
+Per accedere da un telefono sulla stessa rete Wi-Fi fidata usa python server.py --lan e http://IP-del-PC:8765.
+Non esporre il server locale a Internet.
+Import PDF prima pagina, TIFF, PSD composito e HEIC secondo decoder; EPS/PS richiede Ghostscript.
+Verificare misure, DPI, specchiatura, separazione spot White e tracciati nel RIP/plotter prima della produzione.
+Il motore AI non è collaudato end-to-end. La versione GitHub Pages non interpreta il testo tramite AI.
